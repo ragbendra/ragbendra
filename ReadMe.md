@@ -1,51 +1,46 @@
-# 💫 About Me:
 # Hi, I'm Raghabendra 👋
 
-I'm a fresh Computer Science graduate who got into backend development by building things rather than following a structured path. Most of what I know came from sitting with a problem, breaking it, and figuring out why.
+I'm a recent Computer Science graduate who got into backend development by building things rather than following a structured path. Most of what I know came from sitting with a problem, breaking it, and figuring out why.
 
-I work primarily with **Python** and have spent the last few months building backend projects using **FastAPI**, **SQLAlchemy**, **MySQL**, **Redis**, and **Docker**. I'm still early in my journey and there's a lot I'm actively learning, but I try to make sure what I build is tested, documented, and reasonably thought through.
+I work primarily with **Python**. This year I've built projects with **FastAPI**, **SQLAlchemy**, **PostgreSQL**, **MySQL**, **Redis** and **Docker**, plus one LLM workflow using **Gemini** and **LangGraph**. I build with AI coding tools (Claude Code, Cursor) and check the output with tests and manual review.
 
+---
+
+## Things I've built
+
+**[Hisab](https://github.com/ragbendra/hisabkhata)** ([live](https://hisabkhata-c6nn.onrender.com))
+A sales and collection ledger for a wholesale fruit trader, built to replace his paper bill book. I spent three days at his business to understand how he works, and he now uses it for his daily entries. Offline-capable PWA, English/Nepali with Bikram Sambat dates, 32 tests, daily backups with a restore check.
+`FastAPI` `PostgreSQL` `React` `TypeScript` `Docker`
+
+**[Distributed rate limiter](https://github.com/ragbendra/rate-limiter-system)**
+Token bucket limiter with per-user state in Redis and free/pro/enterprise tiers. Redis WATCH/MULTI keeps the check-and-update atomic across instances: 300 simultaneous requests allowed exactly 100.
+`FastAPI` `Redis` `Docker`
+
+**Invoice extraction agent**
+Reads invoice PDFs, uses Gemini with a Pydantic schema to pull out vendor, date, total and line items, and sends uncertain results to a human review step. Corrections are stored next to the original values.
+`FastAPI` `LangGraph` `Gemini API` `MySQL` `Redis` `Docker`
 
 ---
 
 ## What I'm comfortable with
-- Python, FastAPI, REST APIs
-- SQLAlchemy, MySQL, Redis
-- Docker, Git
-- pytest, basic async programming
+- Python, SQL, REST API design
+- FastAPI, SQLAlchemy, Pydantic
+- PostgreSQL, MySQL, Redis
+- Docker, Docker Compose, Git, pytest
 
 ---
 
 ## What I'm working towards
-Getting into a backend role where I can work alongside experienced engineers, contribute meaningfully, and keep learning from real production systems.
+A backend role where I can work alongside experienced engineers, contribute meaningfully, and keep learning from real production systems. I'm also open to building AI tools for clients.
 
 ---
 
-
-![](https://komarev.com/ghpvc/?username=ragbendra)
-
+![](https://nirzak-streak-stats.vercel.app/?user=ragbendra&theme=shadow_blue&hide_border=false)
 
 ---
 
+## Socials
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/raghabendrakumarshah) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:raghabendrashah.dev@gmail.com) [![Website](https://img.shields.io/badge/Website-121011?logo=vercel&logoColor=white)](https://raghabendrashah.vercel.app/)
 
-
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://linkedin.com/in/raghabendrakumarshah) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:raghabendrashah.1234@gmail.com) 
-
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=ragbendra&theme=shadow_blue&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=ragbendra&theme=shadow_blue&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=ragbendra&theme=shadow_blue&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=ragbendra&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
----
-[![](https://visitcount.itsvg.in/api?id=ragbendra&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## Tech stack
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white) ![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/postgresql-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![Docker](https://img.shields.io/badge/docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
